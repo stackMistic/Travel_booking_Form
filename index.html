@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel booking site</title>
+    <style>
+        /* Reset some defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #222;
+}
+
+/* Page title */
+h1 {
+    margin-bottom: 20px;
+    color: white;
+    font-size: 26px;
+}
+
+/* Form container */
+form {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px; /* spacing between fields */
+}
+
+/* Each form group */
+form div {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    border-color: #0072ff;
+    box-shadow: 0 0 6px rgba(0, 114, 255, 0.3);
+    outline: none;
+}
+
+/* Button */
+button {
+    background: #0072ff;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #0057cc;
+    transform: translateY(-2px);
+}
+
+    </style>
+</head>
+
+<body>
+    <h1>This is your Travell booking form</h1>
+    <form action="">
+        <div>
+            <label for="name">Name</label>
+            <input id="name" type="name" placeholder="Enter Your Name">
+        </div>
+        <div>
+            <label for="age">Age</label>
+            <input id="age" type="age" placeholder="Enter your Age">
+        </div>
+        <div>
+            <label for="phoneno">Phone No.</label>
+            <input id="phoneno" type="phoneno" placeholder="Enter Your Phone No.">
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="Enter Your Email">
+        </div>
+        <div>
+            <label for="address">Address</label>
+            <input id="address" type="address" placeholder="Enter Your Address">
+        </div>
+        <div>
+            <button type="Submitt">Submitt</button>
+        </div>
+    </form>
+
+</body>
+
+</html>
